@@ -1,0 +1,89 @@
+@charset "UTF-8" ;
+html {
+    font-size:  100%;
+}
+a {
+    text-decoration: 
+}
+li {
+    list-style: none;
+}
+img {
+    max-width: 100%;
+}
+
+.site-title{
+    width:  120px;
+    line-height: 1px;
+    padding: 10px 0px;
+}
+.site-title a{
+    display: block;
+}
+/* ヘッダー */
+ header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin: auto;
+ }
+ 
+ header ul {
+    display: flex;
+    padding: 10px 0;
+ }
+ header li {
+    padding: 10px;
+ }
+ header a {
+    text-decoration: none;
+    color: black;
+ }
+ header li :hover {
+    opacity: 0.7;
+ }
+
+ /* メイン*/
+ @media only screen and { max-width : 1080px ;
+    .main-visual img {
+        object-fit: cover;
+ }
+}
+ #about h2{
+    display: flex;
+    justify-content: center;
+ }
+ #about img {
+    border-radius: 100%;
+    width: 200px;
+    height: 200px;
+ }
+@media only screen and{ max-width: 1080px;
+    #about {
+        display: flex;
+        justify-items: center;
+
+    }
+    
+}
+
+
+ #about .me{
+    display: flex;
+    margin-left: 100px;
+    gap: 50px;
+    align-items: center;
+    
+ }
+#bicycle h2 {
+    display: flex;
+    justify-content: center;
+}
+
+ #bicycle ul{
+    display: flex;
+    gap: 20px;
+ }
+ #bicycle li {
+    justify-items: center;
+ }
